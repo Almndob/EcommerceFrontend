@@ -1,0 +1,111 @@
+
+<nav class="navbar navbar-expand-lg bg-white shadow-sm py-3">
+  <div class="container">
+
+    <!-- Brand -->
+    <a class="navbar-brand fw-bold fs-3 text-primary" href="#">
+      <i class="bi bi-shop me-2"></i>
+      E-Shop
+    </a>
+
+    <!-- Mobile Toggle -->
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#mainNavbar"
+      aria-controls="mainNavbar"
+      aria-expanded="false"
+      aria-label="Toggle navigation">
+
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Navbar Content -->
+    <div class="collapse navbar-collapse" id="mainNavbar">
+
+      <!-- Navigation Links -->
+      <ul class="navbar-nav mx-auto mb-3 mb-lg-0 gap-lg-3">
+
+        <li class="nav-item">
+          <a class="nav-link active fw-semibold" href="#">
+            Home
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link fw-semibold" href="#">
+            Products
+          </a>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a
+            class="nav-link dropdown-toggle fw-semibold"
+            href="#"
+            role="button"
+            data-bs-toggle="dropdown"
+            aria-expanded="false">
+            Categories
+          </a>
+
+          <ul class="dropdown-menu border-0 shadow">
+            <li><a class="dropdown-item" href="#">Electronics</a></li>
+            <li><a class="dropdown-item" href="#">Clothing</a></li>
+            <li><a class="dropdown-item" href="#">Accessories</a></li>
+            <li><a class="dropdown-item" href="#">Home & Living</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link fw-semibold" href="#">
+            About
+          </a>
+        </li>
+
+      </ul>
+
+      <!-- Search -->
+      <form class="d-flex me-lg-3 mb-3 mb-lg-0" role="search">
+        <input
+          class="form-control rounded-pill"
+          type="search"
+          placeholder="Search products..."
+          aria-label="Search products">
+
+        <button class="btn btn-primary rounded-pill ms-2 px-3"
+          type="submit">
+          <i class="bi bi-search"></i>
+        </button>
+      </form>
+
+      <!-- User Actions -->
+      <div class="d-flex align-items-center gap-2">
+
+        <a href="#" class="btn btn-outline-primary rounded-pill">
+          <i class="bi bi-person me-1"></i>
+          Login
+        </a>
+
+        <a href="#" class="btn btn-primary rounded-pill">
+          Register
+        </a>
+
+        <!-- Shopping Cart -->
+        <a href="#"
+          class="btn btn-light position-relative rounded-circle ms-1"
+          aria-label="Shopping cart">
+
+          <i class="bi bi-cart3 fs-5"></i>
+
+          <span class="position-absolute top-0 start-100 translate-middle
+            badge rounded-pill bg-danger">
+            3
+          </span>
+        </a>
+
+      </div>
+
+    </div>
+  </div>
+</nav>
