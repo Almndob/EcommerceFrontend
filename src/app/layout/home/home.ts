@@ -11,10 +11,10 @@ export class Home {
   categories:ICategory[] = [];
   constructor(){
     this.categories =[
-      {id:1, name :'Electronics',isActive:false},
-      {id:2, name :'Fashion',isActive:false},
-      {id:3, name :'Accessories', isActive : false},
-      {id:4, name :'Home & Living', isActive : false},
+      {id:1, name :'Electronics',isActive:true},
+      {id:2, name :'Fashion',isActive:true},
+      {id:3, name :'Accessories', isActive : true},
+      {id:4, name :'Home & Living', isActive : true},
     ];
   }
 
