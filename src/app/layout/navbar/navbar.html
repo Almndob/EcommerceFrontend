@@ -50,10 +50,13 @@
           </a>
 
           <ul class="dropdown-menu border-0 shadow">
-            <li><a class="dropdown-item" href="#">Electronics</a></li>
-            <li><a class="dropdown-item" href="#">Clothing</a></li>
+            @for (category of activeCategories; track category.id) {
+            <li><a class="dropdown-item" href="#">{{category.name}}</a></li>
+
+            }
+            <!-- <li><a class="dropdown-item" href="#">Clothing</a></li>
             <li><a class="dropdown-item" href="#">Accessories</a></li>
-            <li><a class="dropdown-item" href="#">Home & Living</a></li>
+            <li><a class="dropdown-item" href="#">Home & Living</a></li> -->
           </ul>
         </li>
 
