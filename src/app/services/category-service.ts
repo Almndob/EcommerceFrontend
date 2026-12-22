@@ -20,4 +20,9 @@ export class CategoryService {
   getActiveCategories(): ICategory[] {
     return this.categories.filter(category => category.isActive);
   }
+  getCategoryById(categoryId: number): ICategory | undefined{
+    return this.categories.find(
+      category => category.id === categoryId
+    );
+  }
 }
